@@ -31,6 +31,6 @@ $favicon = "static/git-favicon.png";
 
 $feature{'javascript-actions'}{'default'} = [1];
 $feature{'highlight'}{'default'} = [1];
-$feature{'snapshot'}{'default'} = ['zip'];
+$feature{'snapshot'}{'default'} = ['zip', 'tgz'];
 $feature{'blame'}{'default'} = [1];
 

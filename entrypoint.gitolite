@@ -22,7 +22,7 @@ if [[ ! -e "${EP_RUN}" ]] ; then
 	else
 		# Empty repository
 		log "Initializing repository ..."
-		su - git --command="gitolite setup -pk \"${EP_SECRETS_ROOT}\"/id_rsa.root.pub"
+		su - git --command="gitolite setup -pk \"${EP_SECRETS_ROOT}\"/id_${EP_SSH_KEY_TYPE}.root.pub"
 		sed --in-place 's/0077/0027/g' "${GITOLITE_HOME}/.gitolite.rc"
 
 		# Clean-up sample hooks
