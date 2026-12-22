@@ -1,4 +1,4 @@
-FROM crashvb/nginx:202405171315@sha256:79be60ec66c9e165dc9e4f12834c833b2f0ee0cd6f8c97770a855597b741467d
+FROM crashvb/nginx:202612221701@sha256:e03b80f652e32872223939a17d2df94f4b96d9266ab5e4286203d59f296b62eb
 ARG org_opencontainers_image_created=undefined
 ARG org_opencontainers_image_revision=undefined
 LABEL \
