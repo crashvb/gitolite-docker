@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source /usr/local/lib/entrypoint.sh
+source /usr/lib/entrypoint.sh
 
 set -e -o pipefail
 
